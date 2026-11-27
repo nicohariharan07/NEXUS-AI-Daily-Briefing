@@ -4,14 +4,6 @@
   <b>An AI-powered personal daily briefing assistant built with n8n, Ollama, Python and JavaScript.</b>
 </p>
 
-<p align="center">
-  ![Status](https://img.shields.io/badge/Status-Completed-success)
-  ![Automation](https://img.shields.io/badge/Automation-n8n-orange)
-  ![AI](https://img.shields.io/badge/AI-Ollama-blue)
-  ![Language](https://img.shields.io/badge/Python-3.x-yellow)
-  ![License](https://img.shields.io/badge/License-MIT-green)
-</p>
-
 ## 📌 Overview
 
 NEXUS AI is a JARVIS-inspired personal assistant that automatically generates intelligent daily briefings using a locally hosted AI model.
